@@ -1,0 +1,623 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+    @page {
+        size: A3 portrait;
+        margin: 12mm 12mm;
+        background-color: #f7fafc;
+    }
+    * {
+        box-sizing: border-box;
+    }
+    body {
+        margin: 0;
+        padding: 0;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        color: #1a202c;
+        line-height: 1.4;
+        font-size: 10pt;
+    }
+    .header-banner {
+        background-color: #1a365d;
+        color: #ffffff;
+        padding: 20px 25px;
+        border-radius: 8px;
+        margin-bottom: 20px;
+        border-bottom: 4px solid #3182ce;
+    }
+    .header-banner h1 {
+        margin: 0;
+        font-size: 24pt;
+        font-weight: 800;
+        letter-spacing: -0.5px;
+    }
+    .header-banner p {
+        margin: 6px 0 0 0;
+        font-size: 11pt;
+        color: #90cdf4;
+    }
+    .intro-box {
+        background-color: #ffffff;
+        border-left: 5px solid #3182ce;
+        padding: 12px 18px;
+        margin-bottom: 20px;
+        border-radius: 0 8px 8px 0;
+        box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+    }
+    .intro-box p {
+        margin: 0;
+        font-size: 10pt;
+    }
+    
+    .key-step {
+        background-color: #ffffff;
+        border: 1px solid #e2e8f0;
+        border-radius: 8px;
+        margin-bottom: 12px;
+        box-shadow: 0 1px 3px rgba(0,0,0,0.02);
+        page-break-inside: avoid;
+    }
+    
+    .step-number {
+        background-color: #2b6cb0;
+        color: #ffffff;
+        font-weight: 700;
+        font-size: 11pt;
+        padding: 8px 12px;
+        border-top-left-radius: 7px;
+        border-top-right-radius: 7px;
+    }
+    
+    .option-table {
+        display: table;
+        width: 100%;
+        border-collapse: collapse;
+    }
+    
+    .option-row {
+        display: table-row;
+        border-top: 1px solid #edf2f7;
+    }
+    
+    .option-letter {
+        display: table-cell;
+        width: 40px;
+        font-weight: bold;
+        color: #4a5568;
+        padding: 10px 12px;
+        vertical-align: middle;
+        background-color: #f7fafc;
+        text-align: center;
+    }
+    
+    .option-text {
+        display: table-cell;
+        padding: 10px 12px;
+        vertical-align: middle;
+    }
+    
+    .option-go {
+        display: table-cell;
+        width: 320px;
+        text-align: right;
+        padding: 10px 12px;
+        vertical-align: middle;
+        font-weight: bold;
+    }
+    
+    .goto-num {
+        color: #2b6cb0;
+        background-color: #ebf8ff;
+        padding: 3px 8px;
+        border-radius: 4px;
+        border: 1px solid #bee3f8;
+    }
+    
+    .result-cloud {
+        color: #ff0000;
+        background-color: #fff5f5;
+        padding: 4px 10px;
+        border-radius: 4px;
+        border: 1px solid #ff0000;
+        font-weight: bold;
+        display: inline-block;
+    }
+</style>
+</head>
+<body>
+
+<div class="header-banner">
+    <h1>Identify a Cloud!</h1>
+    <p>Should have all of the world's clouds, natural or not, all as a dichotomous key.</p>
+</div>
+
+<div class="intro-box">
+    <p><strong>Instruction:</strong> Start at Step 1 and match the cloud to the next step; keep going until you find your cloud.</p>
+</div>
+
+<div class="key-container">
+
+    <!-- STEP 1 -->
+    <div class="key-step">
+        <div class="step-number">Step 1: Location/Altitude</div>
+        <div class="option-table">
+            <div class="option-row">
+                <div class="option-letter">1A</div>
+                <div class="option-text">The cloud is formed purely due to localized anthropogenic (human) or severe surface terragenic/geothermal activities (e.g., aircraft, industry, volcanism, waterfalls).</div>
+                <div class="option-go"><span class="goto-num">Go to Step 2 (Special Origins)</span></div>
+            </div>
+            <div class="option-row">
+                <div class="option-letter">1B</div>
+                <div class="option-text">The cloud forms naturally via traditional atmospheric meteorology in the upper mesosphere/stratosphere.</div>
+                <div class="option-go"><span class="goto-num">Go to Step 3 (Extreme Altitude)</span></div>
+            </div>
+            <div class="option-row">
+                <div class="option-letter">1C</div>
+                <div class="option-text">The cloud forms naturally inside the standard troposphere.</div>
+                <div class="option-go"><span class="goto-num">Go to Step 5 (Troposphere)</span></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- STEP 2 -->
+    <div class="key-step">
+        <div class="step-number">Step 2: Special Clouds (Genitus / Mutatus)</div>
+        <div class="option-table">
+            <div class="option-row">
+                <div class="option-letter">2A</div>
+                <div class="option-text">Linear ice-crystal clouds generated directly behind high-altitude aircraft engines.</div>
+                <div class="option-go"><span class="result-cloud">Cirrus homogenitus (Contrails)</span></div>
+            </div>
+            <div class="option-row">
+                <div class="option-letter">2B</div>
+                <div class="option-text">Persistent aircraft contrails that have spread wide over time, morphing into broad, messy cirrus sheets.</div>
+                <div class="option-go"><span class="result-cloud">Cirrus homomutatus</span></div>
+            </div>
+            <div class="option-row">
+                <div class="option-letter">2C</div>
+                <div class="option-text">Thick cumulus/storm towers generated by intense thermal energy from wildfires or volcanic eruptions.</div>
+                <div class="option-go"><span class="result-cloud">Flammagenitus (Pyrocumulus)</span></div>
+            </div>
+            <div class="option-row">
+                <div class="option-letter">2D</div>
+                <div class="option-text">Low cloud layers or localized mist generated continuously by humidity kicked up from massive waterfalls.</div>
+                <div class="option-go"><span class="result-cloud">Cataractagenitus</span></div>
+            </div>
+            <div class="option-row">
+                <div class="option-letter">2E</div>
+                <div class="option-text">Localized stratus clouds growing directly out of moisture transpired by dense forest canopies.</div>
+                <div class="option-go"><span class="result-cloud">Silvagenitus</span></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- STEP 3 -->
+    <div class="key-step">
+        <div class="step-number">Step 3: Extremely High Altitude</div>
+        <div class="option-table">
+            <div class="option-row">
+                <div class="option-letter">3A</div>
+                <div class="option-text">Cloud is impossibly high up in the mesosphere (80 to 85 km), glowing electric silver-blue against deep night skies.</div>
+                <div class="option-go"><span class="goto-num">Go to Step 4 (Noctilucent)</span></div>
+            </div>
+            <div class="option-row">
+                <div class="option-letter">3B</div>
+                <div class="option-text">Cloud sits in the stratosphere (15 to 30 km), displaying iridescent nacreous mother-of-pearl neon colors near twilight.</div>
+                <div class="option-go"><span class="result-cloud">Polar Stratospheric Cloud (PSC) Type II (Nacreous)</span></div>
+            </div>
+            <div class="option-row">
+                <div class="option-letter">3C</div>
+                <div class="option-text">Cloud is stratospheric but displays a flat, dull, diffuse yellowish sheet appearance.</div>
+                <div class="option-go"><span class="result-cloud">PSC Type I (Nitric Acid/Water)</span></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- STEP 4 -->
+    <div class="key-step">
+        <div class="step-number">Step 4: Noctilucent (NLC) Subtypes</div>
+        <div class="option-table">
+            <div class="option-row">
+                <div class="option-letter">4A</div>
+                <div class="option-text">Extremely thin, featureless, tenuous veil structure.</div>
+                <div class="option-go"><span class="result-cloud">Noctilucent Type 1 (Veils)</span></div>
+            </div>
+            <div class="option-row">
+                <div class="option-letter">4B</div>
+                <div class="option-text">Long, broad, parallel lines or bands.</div>
+                <div class="option-go"><span class="result-cloud">Noctilucent Type 2 (Bands)</span></div>
+            </div>
+            <div class="option-row">
+                <div class="option-letter">4C</div>
+                <div class="option-text">Short, tightly spaced parallel lines or sharp wave-like undulations.</div>
+                <div class="option-go"><span class="result-cloud">Noctilucent Type 3 (Billows)</span></div>
+            </div>
+            <div class="option-row">
+                <div class="option-letter">4D</div>
+                <div class="option-text">Distinctly swirling, looping rings with dark centers.</div>
+                <div class="option-go"><span class="result-cloud">Noctilucent Type 4 (Whirls)</span></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- STEP 5 -->
+    <div class="key-step">
+        <div class="step-number">Step 5: Structure</div>
+        <div class="option-table">
+            <div class="option-row">
+                <div class="option-letter">5A</div>
+                <div class="option-text">Clouds display explicit convective vertical expansion, taking on heap-like, towering, or massive blocky profiles.</div>
+                <div class="option-go"><span class="goto-num">Go to Step 6 (Convective Focus)</span></div>
+            </div>
+            <div class="option-row">
+                <div class="option-letter">5B</div>
+                <div class="option-text">Clouds present as widespread flat horizontal sheets, layered blocks, or thin fibrous wispy tracks.</div>
+                <div class="option-go"><span class="goto-num">Go to Step 10 (Layered & Wispy)</span></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- STEP 6 -->
+    <div class="key-step">
+        <div class="step-number">Step 6: Severity/Convection </div>
+        <div class="option-table">
+            <div class="option-row">
+                <div class="option-letter">6A</div>
+                <div class="option-text">Massive multi-level storm tower generating lightning, heavy rain, or severe hail.</div>
+                <div class="option-go"><span class="goto-num">Go to Step 7 (Cumulonimbus)</span></div>
+            </div>
+            <div class="option-row">
+                <div class="option-letter">6B</div>
+                <div class="option-text">Isolated puffy, heaped clouds with flat horizontal bases and clean white sunlit rims; no storm activity.</div>
+                <div class="option-go"><span class="goto-num">Go to Step 9 (Cumulus Species)</span></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- STEP 7 -->
+    <div class="key-step">
+        <div class="step-number">Step 7: Cumulonimbus Features & Accessories/Parts </div>
+        <div class="option-table">
+            <div class="option-row">
+                <div class="option-letter">7A</div>
+                <div class="option-text">The upper storm crown has flattened out into a vast, fibrous, icy anvil shield (incus).</div>
+                <div class="option-go"><span class="goto-num">Go to Step 8 (Anvil Features)</span></div>
+            </div>
+            <div class="option-row">
+                <div class="option-letter">7B</div>
+                <div class="option-text">The storm tower is vast but maintains a rounded, puffy cauliflower top; has not yet frozen or flattened out.</div>
+                <div class="option-go"><span class="result-cloud">Cumulonimbus calvus (Cb cal)</span></div>
+            </div>
+            <div class="option-row">
+                <div class="option-letter">7C</div>
+                <div class="option-text">The base of the storm features a rotating, low-hanging, wall-like block structure from which tornadoes can emerge.</div>
+                <div class="option-go"><span class="result-cloud">Cumulonimbus + Murus (Wall Cloud)</span></div>
+            </div>
+            <div class="option-row">
+                <div class="option-letter">7D</div>
+                <div class="option-text">A low, horizontal wedge-shaped cloud bound tightly to the leading storm gust front, looking like a terrifying shelf.</div>
+                <div class="option-go"><span class="result-cloud">Cumulonimbus + Arcus (Shelf Cloud)</span></div>
+            </div>
+            <div class="option-row">
+                <div class="option-letter">7E</div>
+                <div class="option-text">A rapidly spinning, conical finger extending down from the base toward the ground.</div>
+                <div class="option-go"><span class="result-cloud">Cumulonimbus + Tuba (Funnel / Tornado)</span></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- STEP 8 -->
+    <div class="key-step">
+        <div class="step-number">Step 8: Cumulonimbus Capillatus Anvil Types</div>
+        <div class="option-table">
+            <div class="option-row">
+                <div class="option-letter">8A</div>
+                <div class="option-text">Underside of the frozen anvil features distinct, smooth, pouch-like bulbous nodes hanging downwards.</div>
+                <div class="option-go"><span class="result-cloud">Cumulonimbus capillatus incus mamma</span></div>
+            </div>
+            <div class="option-row">
+                <div class="option-letter">8B</div>
+                <div class="option-text">A separate, thin, smooth cap-like veil sits draped directly over or piercing through the growing convective top.</div>
+                <div class="option-go"><span class="result-cloud">Cumulonimbus + Pileus (Cap Cloud)</span></div>
+            </div>
+            <div class="option-row">
+                <div class="option-letter">8C</div>
+                <div class="option-text">A wide, thin, horizontal sheet cloud wraps around the middle or top section of the storm.</div>
+                <div class="option-go"><span class="result-cloud">Cumulonimbus + Velum</span></div>
+            </div>
+            <div class="option-row">
+                <div class="option-letter">8D</div>
+                <div class="option-text">Standard, massive fibrous anvil structure without secondary caps, veils, or downward pouches.</div>
+                <div class="option-go"><span class="result-cloud">Cumulonimbus capillatus (Cb cap)</span></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- STEP 9 -->
+    <div class="key-step">
+        <div class="step-number">Step 9: Cumulus Sub-Species</div>
+        <div class="option-table">
+            <div class="option-row">
+                <div class="option-letter">9A</div>
+                <div class="option-text">Clouds are torn, ragged, highly unstable fragments changing shape instantly in high wind.</div>
+                <div class="option-go"><span class="result-cloud">Cumulus fractus (Cu fra) [May form as Pannus under storm bases]</span></div>
+            </div>
+            <div class="option-row">
+                <div class="option-letter">9B</div>
+                <div class="option-text">Tiny, shallow, completely flat-bottomed puff patches. Fair weather signature.</div>
+                <div class="option-go"><span class="result-cloud">Cumulus humilis (Cu hum)</span></div>
+            </div>
+            <div class="option-row">
+                <div class="option-letter">9C</div>
+                <div class="option-text">Medium-sized convective blocks whose height is near equivalent to their width.</div>
+                <div class="option-go"><span class="result-cloud">Cumulus mediocris (Cu med)</span></div>
+            </div>
+            <div class="option-row">
+                <div class="option-letter">9D</div>
+                <div class="option-text">Massive, deeply towering, multi-layered vertical stack with high-energy boiling cauliflower crowns.</div>
+                <div class="option-go"><span class="result-cloud">Cumulus congestus (Cu con)</span></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- STEP 10 -->
+    <div class="key-step">
+        <div class="step-number">Step 10: Layered or Sheets</div>
+        <div class="option-table">
+            <div class="option-row">
+                <div class="option-letter">10A</div>
+                <div class="option-text">Clouds consist exclusively of high-altitude, detached, brilliant white ice crystal wisps, threads, or needles.</div>
+                <div class="option-go"><span class="goto-num">Go to Step 11 (Cirrus Sub-Species)</span></div>
+            </div>
+            <div class="option-row">
+                <div class="option-letter">10B</div>
+                <div class="option-text">Clouds present as widespread continuous grey/white sheets or repetitive rippled/rolled patches.</div>
+                <div class="option-go"><span class="goto-num">Go to Step 12 (Stratus / Cumulo-form Layers)</span></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- STEP 11 -->
+    <div class="key-step">
+        <div class="step-number">Step 11: Cirrus Sub-Species</div>
+        <div class="option-table">
+            <div class="option-row">
+                <div class="option-letter">11A</div>
+                <div class="option-text">Straight or gently curved thin lines lacking any hooks, tufts, or complex towers.</div>
+                <div class="option-go"><span class="result-cloud">Cirrus fibratus (Ci fib)</span></div>
+            </div>
+            <div class="option-row">
+                <div class="option-letter">11B</div>
+                <div class="option-text">Wispy filaments hooked or curled upward at their tips (classic horse-tails).</div>
+                <div class="option-go"><span class="result-cloud">Cirrus uncinus (Ci unc)</span></div>
+            </div>
+            <div class="option-row">
+                <div class="option-letter">11C</div>
+                <div class="option-text">Thick, dense, slightly greyish patches capable of obscuring or hiding the sun entirely.</div>
+                <div class="option-go"><span class="result-cloud">Cirrus spissatus (Ci spi)</span></div>
+            </div>
+            <div class="option-row">
+                <div class="option-letter">11D</div>
+                <div class="option-text">Tiny vertical plumes or mini towers growing upwards out of a baseline layer.</div>
+                <div class="option-go"><span class="result-cloud">Cirrus castellanus (Ci cas)</span></div>
+            </div>
+            <div class="option-row">
+                <div class="option-letter">11E</div>
+                <div class="option-text">Small, ragged, isolated tufts with messy, trailing lower borders.</div>
+                <div class="option-go"><span class="result-cloud">Cirrus floccus (Ci flo)</span></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- STEP 12 -->
+    <div class="key-step">
+        <div class="step-number">Step 12: Continuous Sheets vs. Fragmented / Patterned</div>
+        <div class="option-table">
+            <div class="option-row">
+                <div class="option-letter">12A</div>
+                <div class="option-text">The cloud layer is mostly uniform, smooth, flat, and featureless with no rolling textures or broken-up grains.</div>
+                <div class="option-go"><span class="goto-num">Go to Step 13 (Uniform Sheets)</span></div>
+            </div>
+            <div class="option-row">
+                <div class="option-letter">12B</div>
+                <div class="option-text">The cloud layer is broken or configured into clear ripples, scales, waves, rollers, or distinct repetitive patterns.</div>
+                <div class="option-go"><span class="goto-num">Go to Step 15 (Patterned)</span></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- STEP 13 -->
+    <div class="key-step">
+        <div class="step-number">Step 13: Featureless Sheets (Altitude, Precipitation, & Opacity)</div>
+        <div class="option-table">
+            <div class="option-row">
+                <div class="option-letter">13A</div>
+                <div class="option-text">High-altitude, thin, completely transparent white ice veil; consistently forms large, crisp optical halo rings around the sun/moon.</div>
+                <div class="option-go"><span class="goto-num">Go to Step 14 (Cirrostratus)</span></div>
+            </div>
+            <div class="option-row">
+                <div class="option-letter">13B</div>
+                <div class="option-text">Mid-altitude, greyish/blue sheet layer; sun is visible only as a dim, fuzzy blur. Never produces halo rings.</div>
+                <div class="option-go"><span class="result-cloud">Altostratus (As)</span></div>
+            </div>
+            <div class="option-row">
+                <div class="option-letter">13C</div>
+                <div class="option-text">Thick, ominous, multi-level dark grey engine. Actively dropping steady, continuous, non-stop rain or snow over wide regions.</div>
+                <div class="option-go"><span class="result-cloud">Nimbostratus (Ns)</span></div>
+            </div>
+            <div class="option-row">
+                <div class="option-letter">13D</div>
+                <div class="option-text">Low-altitude, uniform, heavy grey blanket sitting close to the earth. May produce fine drizzle.</div>
+                <div class="option-go"><span class="goto-num">Go to Step 17 (Stratus)</span></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- STEP 14 -->
+    <div class="key-step">
+        <div class="step-number">Step 14: Cirrostratus Breakdown</div>
+        <div class="option-table">
+            <div class="option-row">
+                <div class="option-letter">14A</div>
+                <div class="option-text">Thin high veil displaying a distinct fibrous texture with fine, thread-like striations.</div>
+                <div class="option-go"><span class="result-cloud">Cirrostratus fibratus (Cs fib)</span></div>
+            </div>
+            <div class="option-row">
+                <div class="option-letter">14B</div>
+                <div class="option-text">A completely uniform, smooth, milky white sheet layout without lines or distinct features.</div>
+                <div class="option-go"><span class="result-cloud">Cirrostratus nebulosus (Cs neb)</span></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- STEP 15 -->
+    <div class="key-step">
+        <div class="step-number">Step 15: Patterns, Ripples, & Size</div>
+        <div class="option-table">
+            <div class="option-row">
+                <div class="option-letter">15A</div>
+                <div class="option-text">Cloud elements are microscopic white ripples, grains, or ripples without any shading; at ultra-high ice-levels.</div>
+                <div class="option-go"><span class="goto-num">Go to Step 16 (Cirrocumulus)</span></div>
+            </div>
+            <div class="option-row">
+                <div class="option-letter">15B</div>
+                <div class="option-text">Cloud elements are medium-sized scales, patches, or rhythmic rollers; white/grey shading; at mid-altitudes.</div>
+                <div class="option-go"><span class="goto-num">Go to Step 18 (Altocumulus)</span></div>
+            </div>
+            <div class="option-row">
+                <div class="option-letter">15C</div>
+                <div class="option-text">Cloud elements are massive, heavy, low-altitude wide rollers, chunky block plates, or dark grey continuous rolls.</div>
+                <div class="option-go"><span class="goto-num">Go to Step 19 (Stratocumulus)</span></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- STEP 16 -->
+    <div class="key-step">
+        <div class="step-number">Step 16: Cirrocumulus Sub-Species</div>
+        <div class="option-table">
+            <div class="option-row">
+                <div class="option-letter">16A</div>
+                <div class="option-text">Spread wide into broad sheets or extensive fields of tiny ripple grains.</div>
+                <div class="option-go"><span class="result-cloud">Cirrocumulus stratiformis (Cc str)</span></div>
+            </div>
+            <div class="option-row">
+                <div class="option-letter">16B</div>
+                <div class="option-text">Sleek, smooth, ice lens-shaped or almond-shaped patches without shading.</div>
+                <div class="option-go"><span class="result-cloud">Cirrocumulus lenticularis (Cc len)</span></div>
+            </div>
+            <div class="option-row">
+                <div class="option-letter">16C</div>
+                <div class="option-text">Tiny rippled elements displaying miniature vertical turrets rising from a base line.</div>
+                <div class="option-go"><span class="result-cloud">Cirrocumulus castellanus (Cc cas)</span></div>
+            </div>
+            <div class="option-row">
+                <div class="option-letter">16D</div>
+                <div class="option-text">Tiny cotton tufts with ragged, broken lower limits.</div>
+                <div class="option-go"><span class="result-cloud">Cirrocumulus floccus (Cc flo)</span></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- STEP 17 -->
+    <div class="key-step">
+        <div class="step-number">Step 17: Stratus Sub-Species</div>
+        <div class="option-table">
+            <div class="option-row">
+                <div class="option-letter">17A</div>
+                <div class="option-text">Completely uniform, featureless low grey canvas sheet layer.</div>
+                <div class="option-go"><span class="result-cloud">Stratus nebulosus (St neb)</span></div>
+            </div>
+            <div class="option-row">
+                <div class="option-letter">17B</div>
+                <div class="option-text">Low sheets torn apart into jagged, irregular, wind-whipped flying fragments.</div>
+                <div class="option-go"><span class="result-cloud">Stratus fractus (St fra)</span></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- STEP 18 -->
+    <div class="key-step">
+        <div class="step-number">Step 18: Altocumulus Species & Other Formations</div>
+        <div class="option-table">
+            <div class="option-row">
+                <div class="option-letter">18A</div>
+                <div class="option-text">Widespread, extensive sheets of medium rollers or scales covering much of the sky.</div>
+                <div class="option-go"><span class="result-cloud">Altocumulus stratiformis (Ac str)</span></div>
+            </div>
+            <div class="option-row">
+                <div class="option-letter">18B</div>
+                <div class="option-text">Smooth, razor-sharp lens/UFO shapes hovering over hilly or mountainous terrain.</div>
+                <div class="option-go"><span class="result-cloud">Altocumulus lenticularis (Ac len)</span></div>
+            </div>
+            <div class="option-row">
+                <div class="option-letter">18C</div>
+                <div class="option-text">Mid-level castle-like towers rising up; a stark indicator of rapid mid-atmosphere destabilization.</div>
+                <div class="option-go"><span class="result-cloud">Altocumulus castellanus (Ac cas)</span></div>
+            </div>
+            <div class="option-row">
+                <div class="option-letter">18D</div>
+                <div class="option-text">Tufted mid-level blocks resembling small cotton patches with messy bases.</div>
+                <div class="option-go"><span class="result-cloud">Altocumulus floccus (Ac flo)</span></div>
+            </div>
+            <div class="option-row">
+                <div class="option-letter">18E</div>
+                <div class="option-text">A solitary, long, horizontal tube cloud rolling on its axis, fully unattached to neighboring clouds.</div>
+                <div class="option-go"><span class="result-cloud">Altocumulus volutus (Ac vol)</span></div>
+            </div>
+            <div class="option-row">
+                <div class="option-letter">18F</div>
+                <div class="option-text">A massive, stark circular hole or canal punched through an otherwise solid sheet, featuring icy wisps falling out of its center.</div>
+                <div class="option-go"><span class="result-cloud">Altocumulus / Cirrocumulus + Cavum (Fallstreak Hole)</span></div>
+            </div>
+            <div class="option-row">
+                <div class="option-letter">18G</div>
+                <div class="option-text">The base of the cloud sheet forms terrifying, chaotic, wildly undulating stormy waves that look completely fluid but do not break.</div>
+                <div class="option-go"><span class="result-cloud">Altocumulus / Stratocumulus + Asperitas</span></div>
+            </div>
+            <div class="option-row">
+                <div class="option-letter">18H</div>
+                <div class="option-text">Perfect, stylized, curling breaking ocean wave tips lining the top or boundary edge of the cloud sheet.</div>
+                <div class="option-go"><span class="result-cloud">Altocumulus / Cirrus + Fluctus (Kelvin-Helmholtz Wave)</span></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- STEP 19 -->
+    <div class="key-step">
+        <div class="step-number">Step 19: Stratocumulus Sub-Species</div>
+        <div class="option-table">
+            <div class="option-row">
+                <div class="option-letter">19A</div>
+                <div class="option-text">Extensive, heavy dark grey fields of regular touching waves or chunky flat plates.</div>
+                <div class="option-go"><span class="result-cloud">Stratocumulus stratiformis (Sc str)</span></div>
+            </div>
+            <div class="option-row">
+                <div class="option-letter">19B</div>
+                <div class="option-text">Elongated, low-altitude smooth lens-like configurations. Rare but highly defined.</div>
+                <div class="option-go"><span class="result-cloud">Stratocumulus lenticularis (Sc len)</span></div>
+            </div>
+            <div class="option-row">
+                <div class="option-letter">19C</div>
+                <div class="option-text">Thick, low clouds presenting clear vertical turret towers growing out of a baseline layer.</div>
+                <div class="option-go"><span class="result-cloud">Stratocumulus castellanus (Sc cas)</span></div>
+            </div>
+            <div class="option-row">
+                <div class="option-letter">19D</div>
+                <div class="option-text">Low rollers breaking apart completely into jagged, fluffy, tufted patches at their base.</div>
+                <div class="option-go"><span class="result-cloud">Stratocumulus floccus (Sc flo)</span></div>
+            </div>
+            <div class="option-row">
+                <div class="option-letter">19E</div>
+                <div class="option-text">A massive, distinct horizontal tube cloud rolling low across the horizon line.</div>
+                <div class="option-go"><span class="result-cloud">Stratocumulus volutus (Sc vol)</span></div>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>
